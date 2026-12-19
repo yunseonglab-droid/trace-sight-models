@@ -1,4 +1,6 @@
-# TRACE Sight 5B
+# TRACE Sight
+
+**비상업 연구 미리보기, 재배포 금지**
 
 EIXORN's lighting analysis model for TRACE on Apple Silicon. The [r23 release](https://github.com/yunseonglab-droid/trace-sight-models/releases/tag/trace-sight-r23-cc53cd55661a) contains 20 quantized weight files. TRACE checks their sizes and SHA-256 digests against the catalog bundled in the app. This repository does not ship the training photographs or the application.
 
